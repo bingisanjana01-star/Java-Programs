@@ -1,0 +1,18 @@
+public class BinarySearch {
+    static int binarySearch(int[] arr,int target){
+        int left = 0;
+        int right = arr.length-1;
+        while(left<=right){
+            int mid = left+(right-left)/2;
+            if(arr[mid]==target) return mid;
+            else if(target>arr[mid]) left=mid+1;
+            else right=mid-1;
+        } 
+        return -1;
+    }
+    public class void main(String[] args){
+        int[] arr = {2,4,6,9,0,12,15,18,19,34,29};
+        int target = 34;
+        System.out.println(binarySearch(arr,target));
+    }
+}

@@ -1,0 +1,17 @@
+public class Perfectsquare{
+    static boolean Perfectsquare_Binary(int n){
+        int left=0,right=n-1;
+        while(left<=right){
+            int mid = (left+right)/2;
+            if(mid*mid == n) return true;
+            else if(mid*mid>n)right = mid-1;
+            else left = mid+1;
+        }
+        return false;
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println(perfectsquare_Binary(n));
+    }
+}
